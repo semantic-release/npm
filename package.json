@@ -36,21 +36,21 @@
     "tempy": "^3.0.0"
   },
   "devDependencies": {
-    "ava": "8.0.1",
+    "ava": "8.6.0",
     "c8": "12.0.0",
     "dockerode": "5.0.1",
-    "got": "16.0.0",
-    "lockfile-lint": "5.0.1",
+    "got": "16.3.0",
+    "lockfile-lint": "5.1.1",
     "ls-engines": "0.10.1",
-    "npm-run-all2": "9.0.3",
-    "p-retry": "8.0.1",
-    "prettier": "3.9.6",
-    "publint": "0.3.24",
-    "semantic-release": "25.0.9",
+    "npm-run-all2": "9.0.4",
+    "p-retry": "9.0.0",
+    "prettier": "3.10.2",
+    "publint": "0.3.25",
+    "semantic-release": "26.0.2",
     "sinon": "22.1.0",
     "stream-buffers": "3.0.3",
     "strip-ansi": "7.2.0",
-    "testdouble": "3.20.2"
+    "testdouble": "4.0.0"
   },
   "engines": {
     "node": ">=26.13"
@@ -122,5 +122,5 @@
       "github>semantic-release/.github:renovate-config"
     ]
   },
-  "packageManager": "npm@11.19.1"
+  "packageManager": "npm@11.21.3"
 }
